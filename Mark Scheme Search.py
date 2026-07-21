@@ -1,11 +1,9 @@
 import requests
 from bs4 import BeautifulSoup
-from pathlib import Path
 import pdfplumber
 import io
-import json
 import streamlit as st
-import base64
+# import base64
 import urllib
 
 subjects = {"Economics (0455)":"https://papers.xtremepape.rs/index.php?dirpath=./CAIE/IGCSE/Economics+%280455%29/&order=0",
